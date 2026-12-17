@@ -1,0 +1,10 @@
+spring:
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+
+app:
+  security:
+    api-key: test-api-key-0123456789abcdef0123456789
+    allowed-origins: http://localhost:3000

@@ -1,0 +1,16 @@
+# Build
+target/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Ambiente e segredos locais
+.env
+*.env
+application-local.yml
+
+# SO
+.DS_Store
+Thumbs.db

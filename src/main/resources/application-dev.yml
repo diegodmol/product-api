@@ -1,0 +1,9 @@
+# Perfil local: ative com SPRING_PROFILES_ACTIVE=dev
+# Credenciais continuam vindo de variáveis de ambiente (DB_USERNAME, DB_PASSWORD, API_KEY).
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:firebird://localhost:3050/C:/Users/diego/Desktop/firebird/caixa.fdb}
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
